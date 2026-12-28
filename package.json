@@ -145,7 +145,7 @@
     "stylelint": "^9.9.0",
     "stylelint-config-twbs-bootstrap": "^0.2.1",
     "uglify-js": "^3.4.9",
-    "vnu-jar": "18.11.5"
+    "vnu-jar": "26.12.22"
   },
   "engines": {
     "node": ">=6"
